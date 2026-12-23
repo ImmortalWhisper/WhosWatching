@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[WhosWatching in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/WhosWatching)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # WhosWatching
 
 See who is watching **your own screen share** in a floating Sunbird panel. The viewer count updates even when the panel is minimized. You can drag the panel by its title bar.
